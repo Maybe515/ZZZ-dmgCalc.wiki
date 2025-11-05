@@ -23,4 +23,31 @@
 ## 📱 レスポンシブデザイン
 - モバイルファーストで設計
 - 1000px以上の画面幅では `.result--fixed` を非表示
-- 小画面では横スクロールを許容し、情報を省略せず表示
+- 小画面では横スクロールを許容
+
+## ♿ アクセシビリティ対応
+### セマンティックHTML
+- 意味のあるタグを優先
+   - 見出し → `<h1>〜<h3>`
+   - リスト → `<ul>/<li>`
+   - 入力フォーム → `<label>` と `<input>` の関連付け
+
+### ARIA属性
+- 計算モード切替や非表示要素に適切なARIA属性を付与
+   - 例：`aria-expanded="true/false"`
+   - 例：`role="alert"` で計算結果をスクリーンリーダーに通知
+
+### キーボード操作
+- すべての操作が Tabキーで移動可能
+- フォーカス時に視覚的なアウトラインを残す（`outline`を消さない）
+
+## ✅ 設計の原則
+- 明確さ：クラス名は役割が一目でわかるように
+- 拡張性：将来的な多言語対応や新UI追加に耐えられる設計
+- 一貫性：BEM命名とユーティリティクラスを混在させず整理
+- アクセシビリティ優先：見た目よりも「誰でも使える」ことを重視
+
+## 🔗 関連ページ
+- [Getting Started](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Getting-Started) – 基本的な導入手順
+- [Usage Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Usage-Guide) – 詳細な操作ガイド
+- [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造と拡張方法
