@@ -7,13 +7,11 @@
 └─📂 json/
    ├─agents.json        # エージェント情報
    ├─enemies.json       # エネミー情報
-   ├─helpTexts.json     # ヘルプテキスト群
-   └─lvCoeffTable.json  # レベル係数テーブル
+   └─helpTexts.json     # ヘルプテキスト群
 ```
 - `agents.json`：エージェント選択時に呼び出すエージェント情報
 - `enemies.json`：エネミー選択時に呼び出すエネミー情報 
 - `helpTexts.json`：（？）をクリックした時に呼び出すテキスト群
-- `lvCoeffTable.json`：キャラレベルに応じて呼び出すレベル係数表
 
 ## 👤 agents.json の構造
 ```json
@@ -52,6 +50,24 @@
 - ティルヴィング(name)：プルダウンに表示されるエネミー名
 - attrWeak：弱点属性
 - attrResist：耐性属性
+
+## 👾 helpTexts.json の構造
+```json
+{
+  "data-key": {
+    "text": [
+      "Text1",
+      "Text2"
+    ]
+  },
+}
+```
+
+**フィールド説明**
+- data-key：ヘルプテキストを呼び出すためのID
+- text：ヘルプテキストとして表示されるテキスト。
+   - `,`で区切ることにより`改行 <br>`することが可能。
+   - HTMLタグやタグよるCSS装飾も利用可能。
 
 ## 📐 設計方針
 - JSON駆動：UIはデータに依存し、コード修正なしでキャラや敵を追加可能
