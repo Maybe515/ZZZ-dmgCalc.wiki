@@ -1,4 +1,4 @@
-## 📗 詳細な使い方 -Usage Guide-
+# 📗 使い方詳細 -Usage Guide-
 このページでは、ゼンレスゾーンゼロ ダメージ計算ツール（ZZZ Dmg Calc）の具体的な操作方法を解説します。 初めての方はまず [Getting Started](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Getting-Started) をご覧ください。
 
 ## 🧩 基本操作フロー
@@ -23,6 +23,7 @@
 4. 結果を確認する
    - 入力項目下の計算結果に、それぞれのダメージが表示されます。
    - 縦長表示およびモバイルでは画面下部に `計算結果` が固定表示されます（1000px以上）
+   - 各結果表示欄の右上を クリック/タップ すると、表示されているダメージ値をクリップボードにコピーすることができます。
 
 ## 🖥️ PCでの利用
 - PCでは、エージェントとエネミーの入力欄が左右に並ぶ`2カラムレイアウト`で表示されます。
@@ -35,5 +36,5 @@
 
 ## 🔗 関連ページ
 - [Getting Started](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Getting-Started) – 基本的な導入手順
-- Data Structure – JSON構造と拡張方法
+- Data Structure(https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造と拡張方法
 - UI/UX Notes – CSS設計とアクセシビリティ対応
