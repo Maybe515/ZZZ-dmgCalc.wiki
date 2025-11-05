@@ -38,7 +38,7 @@
 ゲーム内のコンテンツおよびリソースの著作権はすべて HoYoverse に帰属します。
 
 ## 🔗 関連ページ
-- Home – Wikiのトップページ
+- [Home](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Home) – Wikiのトップページ
 - [Usage Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Usage-Guide) – 詳細な操作ガイド
 - [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造と拡張方法
 - [UI/UX Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/UI-UX-Notes) – CSS設計とアクセシビリティ対応
