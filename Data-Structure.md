@@ -51,7 +51,7 @@
 - attrWeak：弱点属性
 - attrResist：耐性属性
 
-## 👾 helpTexts.json の構造
+## 📜 helpTexts.json の構造
 ```json
 {
   "data-key": {
