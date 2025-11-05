@@ -25,7 +25,7 @@
 
 ### 📜 その他（GitHub）
 - [ZZZ-dmgCalc - GutHub.com](https://github.com/Maybe515/ZZZ-dmgCalc) – プロジェクトページ
-- [CHANGELOG.md](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/) – 更新履歴
+- [CHANGELOG.md](https://github.com/Maybe515/ZZZ-dmgCalc/blob/main/CHANGELOG.md) – 更新履歴
 - [README.md](https://github.com/Maybe515/ZZZ-dmgCalc/blob/main/README.md) – 簡易的なまとめ  
   👉 今後の展望や参考文献はこちらをご覧ください
 
