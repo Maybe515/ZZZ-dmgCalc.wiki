@@ -2,6 +2,10 @@
 ようこそ！ ここは ゼンレスゾーンゼロ ダメージ計算ツール（ZZZ Dmg Calc）の Wiki です。  
 この Wiki では、ツールの使い方・開発者向けの技術情報・更新履歴などをまとめています。
 
+- 本ツールをご利用の方は以下URLよりアクセスください。  
+  [ゼンレスゾーンゼロ ダメージ計算ツール -ZZZ Dmg Calc-](https://maybe515.github.io/ZZZ-dmgCalc/)
+
+
 ## 📖 プロジェクト概要
 - 目的：ゼンレスゾーンゼロのキャラクターやエネミーのデータをもとに、ダメージ計算を行うための非公式ツール
 - 特徴：
@@ -20,10 +24,16 @@
 - [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造と拡張方法
 - [UI/UX Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/UI-UX-Notes) – CSS設計とアクセシビリティ対応
 
-### 📜 その他
+### 📜 その他（GitHub）
+- [ZZZ-dmgCalc - GutHub.com](https://github.com/Maybe515/ZZZ-dmgCalc) – プロジェクトページ
 - [CHANGELOG.md](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/) – 更新履歴
 - [README.md](https://github.com/Maybe515/ZZZ-dmgCalc/blob/main/README.md) – 簡易的なまとめ  
-  
+  👉 今後の展望や参考文献はこちらをご覧ください
+
+## ✉ 連絡先
+改善提案やバグ報告、ご要望等は以下よりご連絡ください。
+- GitHub: [ZZZ-dmgCalc - Issues](https://github.com/Maybe515/ZZZ-dmgCalc/issues)
+- HoYoLAB: [めいびぃ / Maybe515](https://www.hoyolab.com/accountCenter/postList?id=144180942)
 
 ## ⚠️ 免責事項
 本ツールは非公式のファンメイドツールであり、HoYoverse とは一切関係がありません。  
