@@ -18,7 +18,6 @@
 ### 👤 ユーザー向け
 - [Getting Started](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Getting-Started) – 基本的な導入手順
 - [Usage Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Usage-Guide) – 詳細な操作ガイド
-- FAQ – よくある質問
 
 ### 🛠️ 開発者向け
 - [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造と拡張方法
