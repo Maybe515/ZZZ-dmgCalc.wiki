@@ -29,12 +29,12 @@
 
 **フィールド説明**
 - アンビー・デマラ(name)：プルダウンに表示されるキャラクター名
-- faction：陣営
-- specialty：役割
-- attribute：属性
-- image：アイコン画像のファイル名
-- rank：キャラのランク
-- link：HoYoWikiのキャラページURLの末番
+- **faction**：陣営
+- **specialty**：役割
+- **attribute**：属性
+- **image**：アイコン画像のファイル名
+- **rank**：キャラのランク
+- **link**：HoYoWikiのキャラページURLの末番
 
 ## 👾 enemies.json の構造
 ```json
@@ -48,8 +48,8 @@
 
 **フィールド説明**
 - ティルヴィング(name)：プルダウンに表示されるエネミー名
-- attrWeak：弱点属性
-- attrResist：耐性属性
+- **attrWeak**：弱点属性
+- **attrResist**：耐性属性
 
 ## 📜 helpTexts.json の構造
 ```json
@@ -64,8 +64,8 @@
 ```
 
 **フィールド説明**
-- data-key：ヘルプテキストを呼び出すためのID
-- text：ヘルプテキストとして表示されるテキスト。
+- **data-key**：ヘルプテキストを呼び出すためのID
+- **text**：ヘルプテキストとして表示されるテキスト。
    - `,`で区切ることにより`改行 <br>`することが可能。
    - HTMLタグやタグよるCSS装飾も利用可能。
 
