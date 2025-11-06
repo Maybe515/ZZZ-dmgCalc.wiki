@@ -78,4 +78,4 @@
 - [Home](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Home) – Wikiのトップページ
 - [Getting Started](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Getting-Started) – 基本的な導入手順
 - [Usage Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Usage-Guide) – 詳細な操作ガイド
-- [UI/UX Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/...) – CSS設計とアクセシビリティ対応
+- [UI/UX Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/UI-UX-Notes) – CSS設計とアクセシビリティ対応
