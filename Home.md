@@ -2,8 +2,8 @@
 ようこそ！ ここは ゼンレスゾーンゼロ ダメージ計算ツール（ZZZ Dmg Calc）の Wiki です。  
 この Wiki では、ツールの使い方・開発者向けの技術情報・更新履歴などをまとめています。
 
-- 本ツールをご利用の方は以下URLよりアクセスください。  
-  [ゼンレスゾーンゼロ ダメージ計算ツール -ZZZ Dmg Calc-](https://maybe515.github.io/ZZZ-dmgCalc/)
+- 本ツールをご利用の方は以下URLよりアクセスください：  
+  👉 https://maybe515.github.io/ZZZ-dmgCalc/
 
 
 ## 📖 プロジェクト概要
