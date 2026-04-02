@@ -1,12 +1,5 @@
 # 📘 はじめに - Getting Started -
 ようこそ！このページでは、ゼンレスゾーンゼロ ダメージ計算ツール（ZZZ Dmg Calc）の使い方を紹介します。  
-このツールは、ゲーム内のキャラクターやエネミーのステータスをもとに、ダメージ計算を行うための軽量なWebアプリです。
-
-## 🧩 このツールでできること
-- ダメージを計算できます
-- 状態異常によるダメージ計算にも対応しています
-- モバイル表示に対応しています
-- 将来的には混沌ダメージ計算や多言語対応も予定しています
 
 ## 🚀 使い方ステップ
 1. ツールを開く
@@ -29,17 +22,7 @@
 
 ## 📱 モバイルでの使い方
 - PCと同様に GitHub Pages で公開されているURLへアクセスすることによりご利用いただけます。
-- 操作感もPCと同様に簡単に操作できるものとなっています。
-
-## ⚠️ 注意事項
-本ツールは非公式のファンメイドツールであり、HoYoverse とは一切関係がありません。
-ゲーム内の仕様変更により、実際の数値とは異なる場合があります。
-
-「HoYoverse」および「ゼンレスゾーンゼロ」は HoYoverse の商標または登録商標です。
-ゲーム内のコンテンツおよびリソースの著作権はすべて HoYoverse に帰属します。
 
 ## 🔗 関連ページ
-- [Home](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Home) – Wikiのトップページ
+- [Home](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Top) – Wikiのトップページ
 - [Usage Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Usage-Guide) – 詳細な操作ガイド
-- [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造と拡張方法
-- [UI/UX Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/UI-UX-Notes) – CSS設計とアクセシビリティ対応
