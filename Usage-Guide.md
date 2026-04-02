@@ -1,5 +1,5 @@
 # 📗 使い方 -Usage Guide-
-このページでは、ゼンレスゾーンゼロ ダメージ計算ツール（ZZZ Dmg Calc）の具体的な操作方法を解説します。  
+このページでは、ゼンレスゾーンゼロ ダメージ計算ツール の具体的な操作方法を解説します。  
 初めての方は [Getting Started](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Getting-Started) をご覧ください。
 
 ## 🧩 基本操作フロー
