@@ -1,18 +1,14 @@
-# 🏠 ホームページ -Home-
+# 🏠 トップページ -Home-
 ようこそ！ ここは ゼンレスゾーンゼロ ダメージ計算ツール（ZZZ Dmg Calc）の Wiki です。  
-この Wiki では、ツールの使い方・開発者向けの技術情報・更新履歴などをまとめています。
+この Wiki では、ツールの使い方・開発者向けの技術情報などをまとめています。
 
 - 本ツールをご利用の方は以下URLよりアクセスください：  
   👉 https://maybe515.github.io/ZZZ-dmgCalc/
 
-
 ## 📖 プロジェクト概要
-- 目的：ゼンレスゾーンゼロのキャラクターやエネミーのデータをもとに、ダメージ計算を行うための非公式ツール
-- 特徴：
-   - JSON駆動のデータ構造でキャラやエネミーを柔軟に追加可能
-   - モバイルでも使いやすいレスポンシブUI
-   - アクセシビリティを考慮した設計（セマンティックHTML、ARIA対応）
-- 免責事項: 本ツールは 非公式のファンメイド であり、HoYoverse 公式とは一切関係ありません
+ゼンレスゾーンゼロのゲーム内の数値をもとにダメージ計算を行うことができる非公式ツールです。
+通常ダメージと状態異常ダメージの両方に対応しており、通常ダメージでは通常時(非会心)、会心時、期待値をそれぞれ同時に算出できます。
+本ツールは、多言語対応しています。現在は日本語と英語のみ対応しています。
 
 ## 📚 Wiki ページ一覧
 ### 👤 ユーザー向け
@@ -26,8 +22,6 @@
 ### 📜 その他（GitHub）
 - [ZZZ-dmgCalc - GutHub.com](https://github.com/Maybe515/ZZZ-dmgCalc) – プロジェクトページ
 - [CHANGELOG.md](https://github.com/Maybe515/ZZZ-dmgCalc/blob/main/CHANGELOG.md) – 更新履歴
-- [README.md](https://github.com/Maybe515/ZZZ-dmgCalc/blob/main/README.md) – 簡易的なまとめ  
-  👉 今後の展望や参考文献はこちらをご覧ください
 
 ## ✉ 連絡先
 改善提案やバグ報告、ご要望等は以下よりご連絡ください。
@@ -49,8 +43,8 @@ Due to possible game updates, actual values may differ.
 
 
 ## 📜 ライセンス
-本プロジェクトは主に個人利用を目的としています。  
+本プロジェクトは主に <ins>**個人利用**</ins> を目的としています。  
 再配布または商用利用は禁止されています。
 
-© 2025 [Maybe515](https://www.hoyolab.com/accountCenter/postList?id=144180942). All rights reserved.  
-This project is for <ins>**personal/fan use only**</ins>. Redistribution or commercial use is prohibited.
+© 2025-2026 [Maybe515](https://www.hoyolab.com/accountCenter/postList?id=144180942). All rights reserved.  
+This project is for <ins>**personal / fan use only**</ins>. Redistribution or commercial use is prohibited.
