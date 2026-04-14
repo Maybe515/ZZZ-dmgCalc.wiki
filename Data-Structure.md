@@ -1,4 +1,4 @@
-# 📘 JSON構造 -Data Structure-
+# JSON構造 -Data Structure-
 このページでは、JSON データの構造について解説します。
 
 ## 📐 設計方針
