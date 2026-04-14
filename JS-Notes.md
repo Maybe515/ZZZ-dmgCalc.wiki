@@ -1,4 +1,4 @@
-# JavaScript 設計 -JS Notes-
+# JavaScript設計 -JS Notes-
 このページでは、 JavaScript の設計方針や実装ルールをまとめています。
 
 ## 🔧 設計方針
