@@ -27,8 +27,9 @@
    - Grid → 2カラムレイアウト (`card--two-column`)
 
 ## 📱 レスポンシブデザイン
-- 1000px以下の画面幅で『計算結果』を画面下部に固定表示
-- 小画面では横スクロールを許容
+- width: 1350px 以下の画面幅で『計算結果』を画面下部に固定表示
+   - 小画面では横スクロールを許容
+   - 開閉タブで『計算結果』を表示 / 非表示
 
 ## ♿ アクセシビリティ対応
 ### ARIA属性
@@ -37,9 +38,8 @@
    - 例：`role="alert"` で計算結果をスクリーンリーダーに通知
 
 ### キーボード操作
-- すべての操作が Tabキーで移動可能
+- Tabキー で移動可能
 - フォーカス時に視覚的なアウトラインを残す（`outline`を消さない）
 
-## 🔗 関連ページ
-- [Home](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Home) – Wikiのトップページ
-- [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造と拡張方法
+---
+<div align="right"><a href="https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Top">トップページに戻る</a></div>
