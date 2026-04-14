@@ -11,18 +11,18 @@
 📂 root/
 └─ 📁 assets/
    └─ 📂 data/
-      ├── 📁 languages/    # 言語データ
+      ├── 📁 languages/         # 言語データ
       │   ├─ en.json
       │   └─ jp.json
       ├── 📁 tables/
-      │   ├─ attributes.json
-      │   ├─ match.json
-      │   ├─ miasma-buff.json
-      │   └─ range.json
-      ├─ agents.json       # エージェント情報
-      ├─ enemies.json      # エネミー情報
-      ├─ helpTexts.json    # ヘルプテキスト群
-      └─ languages.json    # 言語の表記リスト
+      │   ├─ attributes.json    # 属性テーブル
+      │   ├─ match.json         # 属性相性補正テーブル
+      │   ├─ miasma-buff.json   # ミアズマシールド補正テーブル
+      │   └─ range.json         # 距離減衰補正テーブル
+      ├─ agents.json            # エージェント情報
+      ├─ enemies.json           # エネミー情報
+      ├─ helpTexts.json         # ヘルプテキスト群
+      └─ languages.json         # 言語の表記リスト
 ```
 
 ## agents.json
