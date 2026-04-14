@@ -39,5 +39,6 @@
 
 5. 入力欄をリセットする
    - 「初期値に戻す」ボタンをクリックすることですべての入力フィールドを初期値に戻すことができます。
+
 ---
 <div align="right"><a href="https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Top">トップページに戻る</a></div>
