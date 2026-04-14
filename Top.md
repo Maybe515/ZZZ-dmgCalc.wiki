@@ -7,13 +7,12 @@
 
 ## 📖 プロジェクト概要
 ゼンレスゾーンゼロのゲーム内の数値をもとにダメージ計算を行うことができる非公式ツールです。
-通常ダメージと状態異常ダメージの両方に対応しており、通常ダメージでは通常時(非会心)、会心時、期待値をそれぞれ同時に算出できます。
-本ツールは、多言語対応しています。現在は日本語と英語のみ対応しています。
+通常ダメージと状態異常ダメージの両方に対応しており、通常ダメージでは通常時(非会心)、会心時、会心率と会心ダメージによる期待値を同時に算出できます。
+本ツールは多言語対応しており、現在は日本語と英語のみ対応しています。
 
 ## 📚 Wiki ページ一覧
 ### 👤 ユーザー向け
-- [Getting Started](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Getting-Started) – 基本的な導入手順
-- [Usage Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Usage-Guide) – 詳細な操作ガイド
+- [User Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/User-Guide) – ユーザーガイド
 
 ### 🛠️ 開発者向け
 - [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造と拡張方法
