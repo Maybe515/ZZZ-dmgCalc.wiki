@@ -40,10 +40,10 @@
 
 ### DOM 操作
 - UI の構造を知らない汎用 DOM ユーティリティは ui/dom-helpers.js で管理
-   - `$()`: getElementById()
-   - `q()` / `qa()`: querySelector() / querySelectorAll()
-   - `al()`: addEventListner()
-   - `ce()`: createElement()
+   - `$()`: ID 要素を取得
+   - `q()` / `qa()`: セレクタで単一要素 / 複数要素を取得
+   - `al()`: イベント登録
+   - `ce()`: 要素生成
 
 ### UI 更新
 - UI更新に関する処理は、`js/ui/updates/` に集約し、責務分離
