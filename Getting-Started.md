@@ -1,28 +1,61 @@
-# 📘 はじめに - Getting Started -
-このページでは、ゼンレスゾーンゼロ ダメージ計算ツール の使い方を紹介します。  
+# JavaScript設計 -JS Notes-
+このページでは、 JavaScript 設計の方針や、実装ルールをまとめています。
 
-## 🚀 使い方ステップ
-1. ツールを開く
-   - 以下のURLにアクセスしてください：  
- 👉 https://maybe515.github.io/ZZZ-dmgCalc/  
+## 🔧 設計方針
+- 可読性・保守性・拡張性を最優先
+   - 1ファイル 1責務
+   - 1関数 1役割
+   - 名前は意味が明確なものに
+   - UI 変更に強い構造を意識
 
-2. 計算モードを切り替える（任意）
-   - UI上のトグルスイッチからモードを切り替えます。
 
-3. キャラクターのパラメータを入力する
-   - 「エージェント」セクションのプルダウンからキャラクターを選択します（任意）
-   - パラメータに数値を入力します。
+### 🗂️ レイヤー構造（責務分離）
+※一部抜粋
+```
+📂 root/
+└─ 📁 assets/
+   └── 📁 js/
+       ├── 📁 calculate/       # 計算ロジック（純粋関数）
+       ├── 📁 core/            # アプリケーションロジック（main.js, validation.js）
+       ├── 📁 data/            # 静的データ（JSON）
+       ├── 📁 events/          # イベント登録
+       ├── 📁 i18n/            # 翻訳辞書
+       ├── 📁 storage/         # LocalStorage
+       └── 📁 ui/
+           ├── 📁 updates/
+           │   ├── derived.js   # UI 派生フィールド更新
+           │   └── helpers.js   # UI 更新の基礎関数
+           ├── dom-helpers.js   # DOM ユーティリティ
+           └── load-css.js      # CSS を読み込むユーティリティ
+```
 
-4. エネミーのパラメータを入力する
-   - 「エネミー」セクションのプルダウンからエネミーを選択します（任意）
-   - 各パラメータに数値を入力します。
+- UI の構造とアプリケーションロジックを混在させない
+   ```
+   UI → getValue → validation → calculation → derived → UI
+   ```
+   例：
+   - UI：DOM から値を取得
+   - validation：妥当性チェック
+   - calculation：計算処理
+   - derived：UI更新
 
-5. 結果を確認する
-   - 入力項目下の計算結果に、それぞれのダメージが表示されます。
+### DOM 操作
+- UI の構造を知らない汎用 DOM ユーティリティは ui/dom-helpers.js で管理
+   - `$()`: getElementById()
+   - `q()` / `qa()`: querySelector() / querySelectorAll()
+   - `al()`: addEventListner()
+   - `ce()`: createElement()
 
-## 📱 モバイルでの使い方
-- PCと同様に GitHub Pages で公開されているURLへアクセスすることによりご利用いただけます。
+### UI 更新
+- UI更新に関する処理は、`js/ui/updates/` に集約し、責務分離
+- 汎用的な UI の表示更新（ラベル・アイコン画像・クラス操作）はすべて updates/helpers.js で管理
+   - `updateText()`
+   - `updateIcon()`
+   - `updateImage()`
+   - `updateLink()`
 
-## 🔗 関連ページ
-- [Home](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Top) – Wikiのトップページ
-- [Usage Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Usage-Guide) – 詳細な操作ガイド
+### イベント
+- イベントハンドラは events/bind-events.js に集約
+
+---
+<div align="right"><a href="https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Top">トップページに戻る</a></div>
