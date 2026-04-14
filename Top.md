@@ -14,7 +14,7 @@
 - [User Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/User-Guide) – ユーザーガイド
 
 ### 🛠️ 開発者向け
-- [JS Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/JS-Notes) – JS設計
+- [JS Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/JS-Notes) – JavaScript設計
 - [UI/UX Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/UI-UX-Notes) – CSS設計とアクセシビリティ対応
 - [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造
 
