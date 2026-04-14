@@ -1,29 +1,28 @@
-# 🏠 トップページ -Home-
+# トップページ -Home-
 ようこそ！ ここは ゼンレスゾーンゼロ ダメージ計算ツール（ZZZ Dmg Calc）の Wiki です。  
-この Wiki では、ツールの使い方・開発者向けの技術情報などをまとめています。
+ここでは、ツールの使い方に加え、開発者向けの技術情報などをまとめています。
 
-- 本ツールをご利用の方は以下URLよりアクセスください：  
-  👉 https://maybe515.github.io/ZZZ-dmgCalc/
+- 本ツールをご利用の方は下記URLよりアクセスください：  
+  https://maybe515.github.io/ZZZ-dmgCalc/
 
 ## 📖 プロジェクト概要
-ゼンレスゾーンゼロのゲーム内の数値をもとにダメージ計算を行うことができる非公式ツールです。
+ゼンレスゾーンゼロのゲーム内の数値をもとにダメージ計算を行うことができる非公式ツールです。  
 通常ダメージと状態異常ダメージの両方に対応しており、通常ダメージでは通常時(非会心)、会心時、会心率と会心ダメージによる期待値を同時に算出できます。
-本ツールは多言語対応しており、現在は日本語と英語のみ対応しています。
 
 ## 📚 Wiki ページ一覧
 ### 👤 ユーザー向け
 - [User Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/User-Guide) – ユーザーガイド
 
 ### 🛠️ 開発者向け
-- [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造と拡張方法
+- [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造
 - [UI/UX Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/UI-UX-Notes) – CSS設計とアクセシビリティ対応
 
 ### 📜 その他（GitHub）
-- [ZZZ-dmgCalc - GutHub.com](https://github.com/Maybe515/ZZZ-dmgCalc) – プロジェクトページ
+- [ZZZ-dmgCalc - GitHub.com](https://github.com/Maybe515/ZZZ-dmgCalc) – プロジェクトページ
 - [CHANGELOG.md](https://github.com/Maybe515/ZZZ-dmgCalc/blob/main/CHANGELOG.md) – 更新履歴
 
 ## ✉ 連絡先
-改善提案やバグ報告、ご要望等は以下よりご連絡ください。
+ご要望や改善提案、バグ報告等は以下よりご連絡ください。
 - GitHub: [ZZZ-dmgCalc - Issues](https://github.com/Maybe515/ZZZ-dmgCalc/issues)
 - HoYoLAB: [めいびぃ / Maybe515](https://www.hoyolab.com/accountCenter/postList?id=144180942)
 
