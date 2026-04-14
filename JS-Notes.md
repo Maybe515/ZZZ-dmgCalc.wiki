@@ -46,7 +46,7 @@
    - `ce()`: 要素生成
 
 ### UI 更新
-- UI更新に関する処理は、`js/ui/updates/` に集約し、責務分離
+- UI更新に関する処理は、js/ui/updates/ に集約し、責務分離
 - 汎用的な UI の表示更新（ラベル・アイコン画像・クラス操作）はすべて updates/helpers.js で管理
    - `updateText()`
    - `updateIcon()`
