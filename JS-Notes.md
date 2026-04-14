@@ -28,11 +28,8 @@
            └── load-css.js      # CSS を読み込むユーティリティ
 ```
 
-- UI の構造とアプリケーションロジックを混在させない
-   ```
-   UI → getValue → validation → calculation → derived → UI
-   ```
-   例：
+- UI の構造とアプリケーションロジックを混在させない  
+   例：`UI → getValue → validation → calculation → derived → UI`
    - UI：DOM から値を取得
    - validation：妥当性チェック
    - calculation：計算処理
