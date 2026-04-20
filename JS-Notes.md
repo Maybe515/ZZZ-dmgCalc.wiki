@@ -20,12 +20,13 @@
        ├── 📁 events/          # イベント登録
        ├── 📁 i18n/            # 翻訳辞書
        ├── 📁 storage/         # LocalStorage
-       └── 📁 ui/
-           ├── 📁 updates/
-           │   ├── derived.js   # UI 派生フィールド更新
-           │   └── helpers.js   # UI 更新の基礎関数
-           ├── dom-helpers.js   # DOM ユーティリティ
-           └── load-css.js      # CSS を読み込むユーティリティ
+       ├── 📁 ui/
+       │   ├── 📁 updates/
+       │   │   ├── derived.js   # UI 派生フィールド更新
+       │   │   └── helpers.js   # UI 更新の基礎関数
+       │   └── load-css.js      # CSS を読み込むユーティリティ
+       └── 📁 utils/
+           └── dom-helpers.js   # DOM 操作の基盤ユーティリティ
 ```
 
 - UI の構造とアプリケーションロジックを混在させない  
@@ -36,7 +37,7 @@
    - derived：UI更新
 
 ### DOM 操作
-- UI の構造を知らない汎用 DOM ユーティリティは ui/dom-helpers.js で管理
+- UI の構造を知らない汎用 DOM ユーティリティは utils/dom-helpers.js で管理
    - `$()`: ID 要素を取得
    - `q()` / `qa()`: セレクタで単一要素 / 複数要素を取得
    - `al()`: イベント登録
@@ -44,7 +45,7 @@
 
 ### UI 更新
 - UI更新に関する処理は、js/ui/updates/ に集約し、責務分離
-- 汎用的な UI の表示更新（ラベル・アイコン画像・クラス操作）はすべて updates/helpers.js で管理
+- 汎用的な UI の表示更新（ラベル・アイコン画像・クラス操作）はすべて updates/update-helpers.js で管理
    - `updateText()`
    - `updateIcon()`
    - `updateImage()`
