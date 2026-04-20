@@ -134,7 +134,7 @@
 - **labelLong**：言語の正規表記。`langSelect` のプルダウンリストに表示される。
 ---
 
-### 言語データ (jp.json, en.json etc.)
+### 言語ファイル (jp.json, en.json etc.)
 - ラベルを置換するための言語データ
 - 言語選択時に読み込まれる。
 
