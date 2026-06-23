@@ -11,16 +11,16 @@
 
 ## 📚 Wiki ページ一覧
 ### 👤 ユーザー向け
-- [User Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/User-Guide) – ユーザーガイド
+- ユーザーガイド: [User Guide](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/User-Guide)
 
 ### 🛠️ 開発者向け
-- [JS Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/JS-Notes) – JavaScript設計
-- [UI/UX Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/UI-UX-Notes) – CSS設計とアクセシビリティ対応
-- [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure) – JSON構造
+- CSS設計とアクセシビリティ対応: [UI/UX Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/UI-UX-Notes)
+- JavaScript設計: [JS Notes](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/JS-Notes)
+- JSON構造: [Data Structure](https://github.com/Maybe515/ZZZ-dmgCalc/wiki/Data-Structure)
 
-### 📜 その他（GitHub）
-- [ZZZ-dmgCalc - GitHub.com](https://github.com/Maybe515/ZZZ-dmgCalc) – プロジェクトページ
-- [CHANGELOG.md](https://github.com/Maybe515/ZZZ-dmgCalc/blob/main/CHANGELOG.md) – 更新履歴
+## 📜 その他（GitHub）
+- プロジェクトページ: [ZZZ-dmgCalc](https://github.com/Maybe515/ZZZ-dmgCalc)
+- 更新履歴: [ZZZ-dmgCalc - CHANGELOG.md](https://github.com/Maybe515/ZZZ-dmgCalc/blob/main/CHANGELOG.md)
 
 ## ✉ 連絡先
 ご要望や改善提案、バグ報告等は以下よりご連絡ください。
